@@ -24,6 +24,11 @@ vendor.debug.camera.single_main2=1
 persist.vendor.camera.privapp.list=org.lineageos.aperture,com.android.camera
 vendor.camera.aux.packagelist=org.lineageos.aperture,com.android.camera
 
+# IMS
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+
 # Netflix
 ro.netflix.channel=004ee050-1a17-11e9-bb61-6f1da27fb55b
 ro.netflix.signup=1
