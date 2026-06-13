@@ -348,20 +348,11 @@ PRODUCT_COPY_FILES += \
 
 # Power
 PRODUCT_PACKAGES += \
-    android.hardware.power-service.pixel-libperfmgr
-
-PRODUCT_PACKAGES += \
-    vendor.mediatek.hardware.mtkpower@1.2-service.stub \
-    vendor.mediatek.hardware.mtkpower@1.0.vendor \
-    vendor.mediatek.hardware.mtkpower@1.1.vendor
-
-PRODUCT_PACKAGES += \
-    android.hardware.power@1.3.vendor
-
-# Power | Dummy mtkperf lib
-PRODUCT_PACKAGES += \
-    libmtkperf_client_vendor \
-    libmtkperf_client
+    android.hardware.power-service.lineage-libperfmgr \
+    vendor.mediatek.hardware.mtkpower@1.2-service.stub:64 \
+    libmtkperf_client_vendor:64 \
+    libmtkperf_client:64 \
+    libpowerhalwrap_vendor:64
 
 # Power configurations
 PRODUCT_COPY_FILES += \
@@ -415,7 +406,19 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek/libmtkperf_client \
     hardware/google/interfaces \
     hardware/google/pixel \
+<<<<<<< HEAD
     hardware/mediatek/wlan/wifi_hal
+=======
+    hardware/lineage/interfaces/power-libperfmgr \
+    hardware/mediatek \
+    hardware/mediatek/wlan/wifi_hal \
+    hardware/mediatek/libmtkperf_client
+
+# Task Profiles
+PRODUCT_COPY_FILES += \
+    system/core/libprocessgroup/profiles/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json \
+    system/core/libprocessgroup/profiles/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json
+>>>>>>> 5dddfa3 (X1: Switch back to lineage libperfmgr)
 
 # Thermal
 PRODUCT_PACKAGES += \
