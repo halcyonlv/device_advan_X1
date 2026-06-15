@@ -436,6 +436,7 @@ PRODUCT_PACKAGES += \
     libprocessgroup_shim \
     libcamera_metadata_shim \
     libstagefright_foundation-v33 \
+    libtinyxml2-v34
 
 PRODUCT_PACKAGES += \
     libutils-v31 \
