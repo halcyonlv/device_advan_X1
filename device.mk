@@ -439,9 +439,6 @@ PRODUCT_PACKAGES += \
     libtinyxml2-v34
 
 PRODUCT_PACKAGES += \
-    libutils-v31 \
-    libhidlbase-v31 \
-    libbinder-v31 \
     libunwindstack.vendor \
     libutilscallstack.vendor
     
