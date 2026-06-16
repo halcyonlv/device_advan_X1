@@ -231,3 +231,4 @@ TARGET_KERNEL_SOURCE := $(KERNEL_PATH)/kernel-headers
 
 # Inherit the proprietary files
 include vendor/advan/X1/BoardConfigVendor.mk
+-include device/prize/pricamera/BoardConfig.mk
