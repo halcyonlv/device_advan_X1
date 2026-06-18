@@ -189,6 +189,7 @@ PRODUCT_PACKAGES += \
 # Init files
 PRODUCT_PACKAGES += \
     fstab.mt6789 \
+    fstab.zram \
     fstab.mt6789.vendor_ramdisk \
     init.connectivity.rc \
     init.insmod.sh \
